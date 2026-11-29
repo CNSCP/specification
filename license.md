@@ -8,4 +8,4 @@ How CNS/CP is licensed — the specification, the software, the Connection Profi
 
 That page is the authoritative statement. This file only points to it, so that there is one text to keep correct rather than two.
 
-The specification itself was developed by Padi, Inc., is published openly here, and may be read, cited and implemented freely.
+The specification was developed by Padi, Inc. and has been contributed to OSTERA, where a Working Group is developing it as an open standard. The texts in this repository are earlier ones, kept as history.

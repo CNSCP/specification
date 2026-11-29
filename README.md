@@ -12,23 +12,36 @@ Profile, a role within it, and the entity they act at. Where two
 declarations fit, the Realm's Governor forms a Connection between them.
 Neither system needs to know the other exists.
 
+## Where the specification is now
+
+CNS/CP has been contributed to [OSTERA](https://www.ostera.org), where
+the [CNSCP Working Group](https://wg.ostera.org/cnscp/) is developing it
+as an open standard. The current text is the Working Group's latest
+draft:
+
+**https://wg.ostera.org/cnscp/work-items/cnscp/**
+
+The texts in this repository are earlier ones, kept as history. The
+Working Group's drafts replace both of them.
+
 ## This repository
 
 | | |
 |---|---|
-| [`cnscp-2026-specification.md`](cnscp-2026-specification.md) | The 2026 revision. Renders here on GitHub. |
-| [`cnscp-2026-specification.pdf`](cnscp-2026-specification.pdf) | The same document, typeset, with line numbers for citation. |
+| [`cnscp-2026-specification.md`](cnscp-2026-specification.md) | The 2026 revision, the working draft of 16 September 2026. Superseded by the Working Group's drafts. Renders here on GitHub. |
+| [`cnscp-2026-specification.pdf`](cnscp-2026-specification.pdf) | The same superseded text, typeset, with line numbers for citation. |
 | [`2022/`](2022/) | The December 2022 specification, unchanged, kept as history. |
 | [`license.md`](license.md) | How CNS/CP is licensed — a pointer to the one authoritative statement at cnscp.io/license. |
 | [`FEEDBACK-LICENSE.md`](FEEDBACK-LICENSE.md) | Terms for feedback submitted through designated channels. |
 
 ## Status
 
-**2026 revision, working draft.** No text herein is final. Appendix C
-lists what the editors know to be unsettled; everything else in the
-document is settled as far as this draft goes.
+**Superseded.** The 2026 revision in this repository is the working
+draft of 16 September 2026. The OSTERA Working Group's drafts have
+replaced it, and it is no longer maintained here. Section numbers in the
+Working Group's drafts differ from this text.
 
-The 2026 revision supersedes the December 2022 specification. It keeps
+The 2026 revision superseded the December 2022 specification. It keeps
 the 2022 design and restates it on a canonical vocabulary, with a
 six-step process, a defined conformance boundary, and three additions:
 Channels, the Realm, and composition across Realms. Appendix B maps the
@@ -51,8 +64,12 @@ Toby Considine and Anto Budiardjo.
 
 ## Feedback
 
-Comment is welcome and should cite the section number. Feedback
-submitted through the channels designated at [cnscp.io](https://cnscp.io)
-is governed by [`FEEDBACK-LICENSE.md`](FEEDBACK-LICENSE.md). During the
-pre-standardization phase the text is maintained by the editors, and this
-repository does not take pull requests against it.
+Comments on the specification go to the OSTERA Working Group. Taking
+part requires OSTERA membership, and anyone may comment once a draft
+reaches Public Review. See
+[how to participate](https://wg.ostera.org/participate/). This
+repository is history and does not take pull requests against the text.
+
+Feedback submitted through the channels designated at
+[cnscp.io](https://cnscp.io) is governed by
+[`FEEDBACK-LICENSE.md`](FEEDBACK-LICENSE.md).
